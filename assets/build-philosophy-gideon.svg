@@ -1,42 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="370" viewBox="0 0 1100 370" role="img" aria-labelledby="t d">
-<title id="t">Gideon principles above the PrometheusFoundry build philosophy</title>
-<desc id="d">Gideon operating principles: one orchestrator, deliberate specialist delegation, bounded execution, evidence-based verification, human approval, and durable handoffs. Below, the animated build philosophy flows from real problem to understanding the workflow, designing the smallest useful system, building and observing, then refining with evidence.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">PrometheusFoundry build philosophy</title>
+<desc id="desc">A clean animated engineering timeline showing five stages: Real Problem, Understand the Workflow, Design the Smallest Useful System, Build Test Observe, and Refine with Evidence. Gideon's operating principles appear as a concise guiding statement.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09111d"/><stop offset="1" stop-color="#172638"/></linearGradient>
- <linearGradient id="line"><stop stop-color="#55d6be"/><stop offset="1" stop-color="#f5ad55"/></linearGradient>
- <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#355064" stroke-opacity=".28"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09121f"/><stop offset=".55" stop-color="#101d2c"/><stop offset="1" stop-color="#172536"/></linearGradient>
+  <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55d6be"/><stop offset=".58" stop-color="#69c8d4"/><stop offset="1" stop-color="#f5ad55"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#55d6be" stop-opacity=".18"/><stop offset="1" stop-color="#55d6be" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7691a5" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1100" height="370" rx="16" fill="url(#bg)" stroke="#315064"/><rect width="1100" height="370" rx="16" fill="url(#grid)"/>
+<rect width="1100" height="430" rx="18" fill="url(#bg)"/>
+<rect width="1100" height="430" rx="18" fill="url(#grid)"/>
+<circle cx="870" cy="40" r="230" fill="url(#halo)"/>
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="28" y="30" fill="#55d6be" font-size="11" font-weight="bold" letter-spacing="3">OPERATING PRINCIPLES / GIDEON</text>
- <text x="1070" y="30" fill="#8da5b5" font-size="10" text-anchor="end" letter-spacing="1">CONTROLLED · OBSERVABLE · RESUMABLE</text>
- <text x="30" y="63" fill="#eef7f7" font-size="19" font-weight="bold">One orchestrator. Intentional delegation. Verified outcomes.</text>
- <text x="30" y="84" fill="#9bb4c3" font-size="11">Plan first · specialists stay scoped · evidence before completion · human approval for consequential actions</text>
+  <text x="48" y="48" fill="#55d6be" font-size="11" font-weight="700" letter-spacing="3">PROMETHEUSFOUNDRY / ENGINEERING METHOD</text>
+  <text x="48" y="91" fill="#f2f7fa" font-size="29" font-weight="700">The build philosophy</text>
+  <text x="48" y="119" fill="#9db2c1" font-size="14">Start with reality. Build with intent. Improve with proof.</text>
+  <path d="M48 145H1052" stroke="#3a5062" stroke-opacity=".75"/>
+  <text x="48" y="174" fill="#f5ad55" font-size="10" font-weight="700" letter-spacing="2">GUIDED BY GIDEON</text>
+  <text x="184" y="174" fill="#d6e3e9" font-size="13">One accountable orchestrator</text>
+  <circle cx="374" cy="170" r="2" fill="#55d6be"/>
+  <text x="391" y="174" fill="#d6e3e9" font-size="13">Deliberate specialist work</text>
+  <circle cx="566" cy="170" r="2" fill="#55d6be"/>
+  <text x="583" y="174" fill="#d6e3e9" font-size="13">Clear boundaries</text>
+  <circle cx="700" cy="170" r="2" fill="#55d6be"/>
+  <text x="717" y="174" fill="#d6e3e9" font-size="13">Evidence-based verification</text>
+  <circle cx="920" cy="170" r="2" fill="#55d6be"/>
+  <text x="937" y="174" fill="#d6e3e9" font-size="13">Human control</text>
 </g>
-<g fill="#102435" stroke="#3a6670">
- <rect x="30" y="105" width="160" height="55" rx="9"/><rect x="207" y="105" width="160" height="55" rx="9"/><rect x="384" y="105" width="160" height="55" rx="9"/><rect x="561" y="105" width="160" height="55" rx="9"/><rect x="738" y="105" width="160" height="55" rx="9"/><rect x="915" y="105" width="155" height="55" rx="9"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
- <g fill="#55d6be" font-size="10" font-weight="bold"><text x="110" y="126">01 / ORCHESTRATE</text><text x="287" y="126">02 / DELEGATE</text><text x="464" y="126">03 / BOUND</text><text x="641" y="126">04 / VERIFY</text><text x="818" y="126">05 / APPROVE</text><text x="992" y="126">06 / HAND OFF</text></g>
- <g fill="#e7f0f4" font-size="12"><text x="110" y="145">One accountable lead</text><text x="287" y="145">Focused specialists</text><text x="464" y="145">Scope &amp; budgets</text><text x="641" y="145">Evidence &amp; tests</text><text x="818" y="145">Human in control</text><text x="992" y="145">Durable context</text></g>
-</g>
-<path d="M190 132H207M367 132H384M544 132H561M721 132H738M898 132H915" stroke="#55d6be" stroke-width="2" fill="none"/>
-<path d="M30 183H1070" stroke="#315064"/>
+<!-- Continuous route -->
+<path d="M105 263H995" stroke="#31495a" stroke-width="3" stroke-linecap="round"/>
+<path d="M105 263H995" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 12" opacity=".75"/>
+<path d="M105 263H995" stroke="url(#flow)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 890" filter="url(#softGlow)">
+  <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" repeatCount="indefinite"/>
+</path>
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="28" y="211" fill="#f5ad55" font-size="11" font-weight="bold" letter-spacing="3">THE BUILD PHILOSOPHY</text>
- <text x="1070" y="211" fill="#8da5b5" font-size="10" text-anchor="end">FROM REAL-WORLD NEED TO PROVEN IMPROVEMENT</text>
+  <g transform="translate(105 263)">
+    <circle r="31" fill="#102c38" stroke="#55d6be" stroke-width="2"/><circle r="22" fill="none" stroke="#55d6be" stroke-opacity=".25"/>
+    <text y="7" text-anchor="middle" fill="#55d6be" font-size="19" font-weight="700">01</text>
+    <text x="0" y="66" text-anchor="middle" fill="#8ca5b5" font-size="10" font-weight="700" letter-spacing="1.5">IDENTIFY</text>
+    <text x="0" y="94" text-anchor="middle" fill="#f1f6f8" font-size="16" font-weight="700">REAL PROBLEM</text>
+  </g>
+  <g transform="translate(327 263)">
+    <circle r="31" fill="#102c38" stroke="#55d6be" stroke-width="2"/><circle r="22" fill="none" stroke="#55d6be" stroke-opacity=".25"/>
+    <text y="7" text-anchor="middle" fill="#55d6be" font-size="19" font-weight="700">02</text>
+    <text x="0" y="66" text-anchor="middle" fill="#8ca5b5" font-size="10" font-weight="700" letter-spacing="1.5">INVESTIGATE</text>
+    <text x="0" y="94" text-anchor="middle" fill="#f1f6f8" font-size="15" font-weight="700">UNDERSTAND THE</text>
+    <text x="0" y="115" text-anchor="middle" fill="#f1f6f8" font-size="15" font-weight="700">WORKFLOW</text>
+  </g>
+  <g transform="translate(549 263)">
+    <circle r="31" fill="#102c38" stroke="#55d6be" stroke-width="2"/><circle r="22" fill="none" stroke="#55d6be" stroke-opacity=".25"/>
+    <text y="7" text-anchor="middle" fill="#55d6be" font-size="19" font-weight="700">03</text>
+    <text x="0" y="66" text-anchor="middle" fill="#8ca5b5" font-size="10" font-weight="700" letter-spacing="1.5">SIMPLIFY</text>
+    <text x="0" y="94" text-anchor="middle" fill="#f1f6f8" font-size="14" font-weight="700">DESIGN THE SMALLEST</text>
+    <text x="0" y="115" text-anchor="middle" fill="#f1f6f8" font-size="14" font-weight="700">USEFUL SYSTEM</text>
+  </g>
+  <g transform="translate(771 263)">
+    <circle r="31" fill="#102c38" stroke="#69c8d4" stroke-width="2"/><circle r="22" fill="none" stroke="#69c8d4" stroke-opacity=".25"/>
+    <text y="7" text-anchor="middle" fill="#69c8d4" font-size="19" font-weight="700">04</text>
+    <text x="0" y="66" text-anchor="middle" fill="#8ca5b5" font-size="10" font-weight="700" letter-spacing="1.5">MAKE IT REAL</text>
+    <text x="0" y="94" text-anchor="middle" fill="#f1f6f8" font-size="15" font-weight="700">BUILD · TEST</text>
+    <text x="0" y="115" text-anchor="middle" fill="#f1f6f8" font-size="15" font-weight="700">· OBSERVE</text>
+  </g>
+  <g transform="translate(995 263)">
+    <circle r="31" fill="#302719" stroke="#f5ad55" stroke-width="2"/><circle r="22" fill="none" stroke="#f5ad55" stroke-opacity=".25"/>
+    <text y="7" text-anchor="middle" fill="#f5ad55" font-size="19" font-weight="700">05</text>
+    <text x="0" y="66" text-anchor="middle" fill="#b6a58d" font-size="10" font-weight="700" letter-spacing="1.5">KEEP IMPROVING</text>
+    <text x="0" y="94" text-anchor="middle" fill="#fff3e3" font-size="15" font-weight="700">REFINE WITH</text>
+    <text x="0" y="115" text-anchor="middle" fill="#fff3e3" font-size="15" font-weight="700">EVIDENCE</text>
+  </g>
 </g>
-<g fill="#122538" stroke="#426174" stroke-width="1.4">
- <rect x="30" y="238" width="180" height="76" rx="11"/><rect x="245" y="238" width="180" height="76" rx="11"/><rect x="460" y="238" width="180" height="76" rx="11"/><rect x="675" y="238" width="180" height="76" rx="11"/><rect x="890" y="238" width="180" height="76" rx="11"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
- <g fill="#55d6be" font-size="10" font-weight="bold" letter-spacing="1"><text x="120" y="260">01 / DISCOVER</text><text x="335" y="260">02 / UNDERSTAND</text><text x="550" y="260">03 / DESIGN</text><text x="765" y="260">04 / BUILD</text><text x="980" y="260">05 / REFINE</text></g>
- <g fill="#f1f6f8" font-size="14" font-weight="bold"><text x="120" y="285">REAL PROBLEM</text><text x="335" y="285">THE WORKFLOW</text><text x="550" y="281">SMALLEST USEFUL</text><text x="550" y="298">SYSTEM</text><text x="765" y="285">TEST · OBSERVE</text><text x="980" y="285">WITH EVIDENCE</text></g>
-</g>
-<g stroke="url(#line)" stroke-width="2.5" fill="none"><path d="M210 276H245M425 276H460M640 276H675M855 276H890"/></g>
-<g fill="#f5ad55" filter="url(#glow)"><circle r="4"><animateMotion dur="6s" repeatCount="indefinite" path="M210 276H890"/></circle></g>
-<g font-family="Arial,Helvetica,sans-serif" fill="#91aaba" font-size="10">
- <text x="30" y="344">PLAN FIRST</text><text x="550" y="344" text-anchor="middle">MAKE THE WORK VISIBLE</text><text x="1070" y="344" text-anchor="end">IMPROVE WITH PROOF</text>
+<g fill="#91aaba" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.4">
+  <text x="48" y="405">PRACTICAL BY DESIGN</text>
+  <text x="550" y="405" text-anchor="middle">ITERATIVE BY NATURE</text>
+  <text x="1052" y="405" text-anchor="end">ACCOUNTABLE BY DEFAULT</text>
 </g>
 </svg>

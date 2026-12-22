@@ -1,115 +1,162 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/prometheus-foundry-banner.svg" width="100%" alt="Animated PrometheusFoundry banner">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/prometheus-foundry-banner.svg" width="100%" alt="PrometheusFoundry animated banner">
 
 # Mubeen Ahmed
+### AV Technical Director · Software Builder · Independent Engineering
 
-### AV Technical Director · Independent Software Builder · Systems Thinker
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=700&color=55D6BE&center=true&vCenter=true&width=950&height=55&lines=Engineering+for+the+real+world.;Live+production+meets+software+engineering.;Building+tools+for+people+who+run+the+show.;Turning+complex+workflows+into+clear+systems." alt="Animated tagline">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=700&color=55D6BE&center=true&vCenter=true&width=950&height=55&lines=Engineering+for+the+real+world.;Where+live+production+meets+software.;Building+systems+that+make+complexity+manageable.;Discover.+Engineer.+Build.+Improve." alt="Animated profile tagline">
 
 [![GitHub followers](https://img.shields.io/github/followers/PrometheusFoundry?style=for-the-badge&logo=github&label=FOLLOWERS&color=172334)](https://github.com/PrometheusFoundry?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=PrometheusFoundry&style=for-the-badge&color=172334&label=PROFILE+VIEWS)](https://github.com/PrometheusFoundry)
-[![Open source](https://img.shields.io/badge/OPEN_SOURCE-BUILDING_IN_PUBLIC-55D6BE?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/PrometheusFoundry?tab=repositories)
+[![Repositories](https://img.shields.io/badge/OPEN_SOURCE-EXPLORE_PROJECTS-55D6BE?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/PrometheusFoundry?tab=repositories)
 
-[About](#about) · [Projects](#featured-projects) · [Architecture](#the-workshop) · [Technology](#technology) · [Connect](#connect)
+[Profile](#who-is-prometheusfoundry) · [Projects](#the-project-ecosystem) · [Architecture](#how-the-pieces-fit) · [Principles](#engineering-principles) · [Activity](#github-activity) · [Connect](#connect)
 
 </div>
 
 ---
 
-## About
+## Who is PrometheusFoundry?
 
-I'm **Mubeen**, an audiovisual Technical Director who builds software.
+I'm **Mubeen**: an audiovisual Technical Director with a passion for building software that solves practical problems.
 
-My professional world is live production: technical rooms, signal paths, equipment, crews, timing, drawings, and the many moving parts that have to work together when a show goes live. That experience shapes the software I build.
+My work starts in the real world: live events, technical production, signal paths, equipment, drawings, cable routes, show workflows, and teams working under pressure. I bring that operational perspective into software engineering.
 
-I’m interested in the space where **real-world operations meet thoughtful engineering**. I build tools that make complex workflows easier to understand, operate, validate, and improve.
+**PrometheusFoundry is my independent engineering workshop.** It is where I develop focused applications at the intersection of AV production, desktop software, automation, and AI-assisted engineering.
 
-I value practical interfaces, transparent logic, resilient systems, and automation that keeps people in control.
+The common thread isn't a particular framework or language. It's a belief that complex work should become easier to understand, coordinate, verify, and improve.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/live-signal.svg" width="100%" alt="Animated live signal visualization">
+
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/live-signal.svg" width="100%" alt="Animated engineering signal visualization">
+
 </div>
 
-## At a glance
+## The engineering focus
 
-| Focus | What that means |
+| Domain | Exploration |
 |---|---|
-| **AV & live production** | Technical direction, show operations, signal flow, equipment and production workflows |
-| **Desktop software** | Purpose-built applications, operator interfaces, offline-capable tools |
-| **Engineering systems** | Traceable calculations, workflow design, validation and integration |
-| **AI & orchestration** | Agent coordination, task planning, model routing and human-supervised automation |
-| **Build philosophy** | Solve real problems. Make the logic visible. Keep the operator in control. |
-
-## Featured projects
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit-public.svg" width="100%" alt="Animated project network">
-</div>
-
-### 🎛️ [StageBay](https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV)
-
-**AV production engineering, brought into one focused workspace.**
-
-StageBay is an evolving desktop toolkit for audiovisual production workflows, with **CablePath** as its cable takeoff foundation. Its direction is to connect drawing-based planning, measured cable routes, equipment information, and reviewable production outputs.
-
-- Drawing-based route measurement and cable takeoff workflows
-- Pull-sheet reconciliation and production data handling
-- Traceable measurements, calculations, and validation
-- Offline-first desktop application direction
-- A modular foundation for additional AV production capabilities
-
-<sub>RUST · TAURI 2 · LEPTOS · SQLITE</sub>
-
-[Explore the StageBay repository →](https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV)
+| **AV production systems** | Drawing-based planning, cable takeoff, equipment workflows, production data |
+| **Desktop engineering** | Native-feeling operator tools, local data, offline-first architecture |
+| **AI orchestration** | Agent coordination, model routing, task supervision, verification |
+| **Workflow design** | Turning fragmented, manual processes into clear and repeatable systems |
+| **Engineering quality** | Explainable results, explicit status, traceability, and human review |
 
 ---
 
-### 🧠 [Gideon](https://github.com/PrometheusFoundry/Codename-Gideon)
+## The project ecosystem
 
-**A command center for AI-assisted engineering.**
-
-Gideon explores a structured way to coordinate complex software work: plan a task, delegate focused responsibilities, supervise execution, and verify the result. The goal is to make multi-agent development more observable and manageable, rather than turning it into an opaque black box.
-
-- Orchestrator-led task planning and delegation
-- Specialist agent roles and model routing
-- Execution visibility, review, and verification concepts
-- Session boundaries, budgets, and handoff workflows
-- Human oversight over consequential decisions
-
-<sub>TAURI 2 · RUST · TYPESCRIPT · AI SYSTEMS</sub>
-
-[Explore the Gideon repository →](https://github.com/PrometheusFoundry/Codename-Gideon)
-
-## The workshop
-
-PrometheusFoundry is my independent engineering space: a place to explore practical software, AV technology, and intelligent systems.
-
-The projects are separate tools with different purposes, connected by a shared engineering approach.
+Two public projects currently define the workshop. They solve different problems, but share the same principles: clear responsibilities, observable behavior, and practical engineering.
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit-public.svg" width="100%" alt="Animated PrometheusFoundry ecosystem showing StageBay and Gideon">
+</div>
+
+### 01 / StageBay
+**AV production engineering**
+
+[![StageBay](https://img.shields.io/badge/PROJECT-STAGEBAY-55D6BE?style=for-the-badge)](https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV)
+[![Rust](https://img.shields.io/badge/RUST-2024-111111?style=flat-square&logo=rust)](https://www.rust-lang.org/)
+[![Tauri](https://img.shields.io/badge/TAURI-2-24C8D8?style=flat-square&logo=tauri)](https://tauri.app/)
+[![Leptos](https://img.shields.io/badge/LEPTOS-0.8-EF3939?style=flat-square)](https://leptos.dev/)
+
+**Every metre of cable, explained.**
+
+StageBay is a desktop toolkit for AV technicians. Its foundation is **CablePath**, a cable takeoff workflow built around measured routes, drawing references, cable data, and reviewable calculations.
+
+| Area | Purpose |
+|---|---|
+| **Plan workspace** | Import DXF plans, view drawings, calibrate units, and trace routes |
+| **Cable takeoff** | Calculate route lengths, transitions, slack, and stock selection |
+| **Pull sheets** | Import, review, map columns, and reconcile production lists |
+| **Traceability** | Keep source references and named contributions behind calculated lengths |
+| **Project data** | Local project storage, revisions, backups, and exports |
+
+**Engineering rule:** if a length cannot be supported by the available information, it stays unresolved. The application should explain what is missing rather than invent a number.
+
+<sub>Current project status: active development. The repository documents which capabilities are built, experimental, partial, or planned. Current validation is based on synthetic fixtures; real-world client data is not included.</sub>
+
+[Explore StageBay →](https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV)
+
+---
+
+### 02 / Gideon
+**AI-assisted engineering orchestration**
+
+[![Gideon](https://img.shields.io/badge/PROJECT-GIDEON-55D6BE?style=for-the-badge)](https://github.com/PrometheusFoundry/Codename-Gideon)
+[![Tauri](https://img.shields.io/badge/TAURI-2-24C8D8?style=flat-square&logo=tauri)](https://tauri.app/)
+[![Rust](https://img.shields.io/badge/RUST-CORE-111111?style=flat-square&logo=rust)](https://www.rust-lang.org/)
+[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+
+**One task. A coordinated team. A result you can inspect.**
+
+Gideon is a desktop command center exploring a more structured way to manage AI-assisted software development. An orchestrator plans work, assigns focused responsibilities, supervises execution, and checks evidence before reporting a result.
+
+| Layer | Responsibility |
+|---|---|
+| **Orchestrator** | Turns a request into a plan and coordinates the work |
+| **Specialists** | Focused roles for implementation, research, architecture, testing, review, and more |
+| **Model routing** | Selects models according to task needs and configured limits |
+| **Execution workspace** | Project consoles, task boards, code and Git workflows |
+| **Knowledge layer** | Project notes, handoffs, memory, and repository context |
+| **Review gates** | Inspect changes and verification evidence before accepting work |
+
+Gideon's guiding idea is simple: **AI work should be observable, bounded, and reviewable.** Agent names and interface concepts are not treated as proof of autonomous capability; the repository distinguishes implemented behavior from proposals and plans.
+
+[Explore Gideon →](https://github.com/PrometheusFoundry/Codename-Gideon)
+
+---
+
+## How the pieces fit
+
+The projects are independent applications, not one integrated product. This map describes the shared engineering philosophy behind them.
 
 ```mermaid
 flowchart TB
-    PF(["PROMETHEUSFOUNDRY"])
-    PF --> AV["AV PRODUCTION"]
-    PF --> AI["AI & ENGINEERING SYSTEMS"]
-    AV --> SB["STAGEBAY"]
-    AI --> GD["GIDEON"]
-    SB -. "operational problem-solving" .- GD
+    PF(["PROMETHEUSFOUNDRY<br/>Independent Engineering"])
+    PF --> REAL["REAL-WORLD SYSTEMS"]
+    PF --> INTEL["INTELLIGENT WORKFLOWS"]
 
-    classDef root fill:#101827,stroke:#55d6be,color:#ffffff,stroke-width:2px
-    classDef domain fill:#172334,stroke:#668596,color:#ffffff
-    classDef project fill:#123b43,stroke:#55d6be,color:#ffffff,stroke-width:2px
+    REAL --> SB["STAGEBAY"]
+    INTEL --> GD["GIDEON"]
+
+    SB --> S1["Measure"]
+    SB --> S2["Reconcile"]
+    SB --> S3["Explain"]
+
+    GD --> G1["Plan"]
+    GD --> G2["Delegate"]
+    GD --> G3["Verify"]
+
+    S1 -. "shared principles" .- G1
+    S2 -. "shared principles" .- G2
+    S3 -. "shared principles" .- G3
+
+    classDef root fill:#101827,stroke:#55d6be,color:#fff,stroke-width:2px
+    classDef domain fill:#172334,stroke:#668596,color:#fff
+    classDef project fill:#123b43,stroke:#55d6be,color:#fff,stroke-width:2px
+    classDef step fill:#202b3a,stroke:#526b7b,color:#dce7ee
     class PF root
-    class AV,AI domain
+    class REAL,INTEL domain
     class SB,GD project
+    class S1,S2,S3,G1,G2,G3 step
 ```
 
-<sub>A conceptual map of the public projects, not a claim that they are already integrated.</sub>
-
+<div align="center">
+<sub>MEASURE · COORDINATE · EXPLAIN · VERIFY</sub>
 </div>
+
+## Engineering principles
+
+| Principle | In practice |
+|---|---|
+| **Evidence over assumption** | Measurements, calculations, and decisions should have a traceable basis. |
+| **Visible state** | Make it clear what is working, blocked, incomplete, or awaiting review. |
+| **Human authority** | Automation should support decisions, not hide consequential actions. |
+| **Resilient by design** | Prefer predictable behavior, local capability, and recoverable workflows where appropriate. |
+| **Purpose-built software** | Build around the actual operator and workflow instead of forcing everything into a generic platform. |
+| **Honest engineering** | Distinguish tested functionality from prototypes, experiments, and roadmap ideas. |
 
 ## Technology
 
@@ -120,22 +167,33 @@ flowchart TB
 [![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
 [![Leptos](https://img.shields.io/badge/Leptos-EF3939?style=for-the-badge)](https://leptos.dev/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+[![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)](https://webassembly.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
 </div>
 
-## How I build
+## GitHub activity
 
-- **Start with the workflow.** Understand the people, constraints, and failure points before designing a solution.
-- **Design for the operator.** Make important information visible and the next action obvious.
-- **Make results explainable.** Show where information came from and how outputs were produced.
-- **Build for resilience.** Prefer predictable behavior, offline capability where it matters, and recoverable workflows.
-- **Use automation responsibly.** Keep AI-assisted work observable, reviewable, and accountable.
-- **Be honest about progress.** Separate working functionality from experiments and future plans.
+<div align="center">
 
-## Current direction
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PrometheusFoundry&show_icons=true&hide_border=true&bg_color=0d1117&title_color=55d6be&icon_color=f5ad55&text_color=c9d1d9&rank_icon=github" alt="GitHub profile statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrometheusFoundry&layout=compact&hide_border=true&bg_color=0d1117&title_color=55d6be&text_color=c9d1d9" alt="Most used public repository languages">
 
-I'm developing a focused collection of AV production tools while exploring better ways to coordinate engineering work with AI. The ambition is not another generic all-in-one platform. It is a set of specialized tools that solve concrete problems, with thoughtful integration where it genuinely helps.
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PrometheusFoundry&hide_border=true&background=0d1117&ring=55d6be&fire=f5ad55&currStreakLabel=55d6be&sideLabels=c9d1d9&dates=8da5b5" alt="GitHub contribution streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrometheusFoundry&bg_color=0d1117&color=c9d1d9&line=55d6be&point=f5ad55&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+
+</div>
+
+<sub>These cards are generated by third-party services and may be unavailable or rate-limited. Language and activity summaries reflect public GitHub data, not a complete measure of work.</sub>
+
+## What I'm exploring
+
+- Building a cohesive toolkit for audiovisual production workflows.
+- Making technical planning and operational calculations easier to inspect.
+- Improving how AI agents collaborate on real software tasks.
+- Designing desktop experiences that feel focused, responsive, and dependable.
+- Connecting tools only where the integration creates real value.
 
 ## Connect
 
@@ -143,12 +201,12 @@ I'm developing a focused collection of AV production tools while exploring bette
 
 [![GitHub](https://img.shields.io/badge/GitHub-PrometheusFoundry-181717?style=for-the-badge&logo=github)](https://github.com/PrometheusFoundry)
 
-**Interested in AV technology, production workflows, desktop software, or AI-assisted engineering?**
+**Interested in AV technology, desktop engineering, or AI-assisted development?**
 
-Explore the repositories, follow the work, or start a discussion.
+Explore the projects, follow the experiments, and see what is being built.
 
-### DISCOVER · ENGINEER · BUILD · REPEAT
+### DISCOVER · ENGINEER · BUILD · IMPROVE
 
-*Build things that make the real work better.*
+*Make complex work easier to understand.*
 
 </div>

@@ -45,7 +45,7 @@ I value practical interfaces, transparent logic, resilient systems, and automati
 ## Featured projects
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit.svg" width="100%" alt="Animated project network">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit.svg?v=2" width="100%" alt="Animated project network">
 </div>
 
 ### 🎛️ [StageBay](https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV)

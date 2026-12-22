@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/prometheus-foundry-banner.svg" width="100%" alt="PrometheusFoundry animated banner">
 
-# Mubeen Ahmed
+# Moe
 ### AV Technical Director · Software Builder · Independent Engineering
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=700&color=55D6BE&center=true&vCenter=true&width=950&height=55&lines=Engineering+for+the+real+world.;Where+live+production+meets+software.;Building+systems+that+make+complexity+manageable.;Discover.+Engineer.+Build.+Improve." alt="Animated profile tagline">

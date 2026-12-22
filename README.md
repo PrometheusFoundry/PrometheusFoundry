@@ -198,7 +198,7 @@ flowchart TB
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrometheusFoundry&hide_border=true&background=0d1117&ring=55d6be&fire=f5ad55&currStreakLabel=55d6be&sideLabels=c9d1d9&dates=8da5b5" alt="GitHub contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrometheusFoundry&bg_color=0d1117&color=c9d1d9&line=55d6be&point=f5ad55&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=PrometheusFoundry&bg_color=0d1117&color=c9d1d9&line=55d6be&point=f5ad55&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
 
 </div>
 

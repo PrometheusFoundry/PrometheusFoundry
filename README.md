@@ -234,25 +234,31 @@ flowchart TB
 
 ## The build philosophy
 
-**Gideon's rule: one task in, one accountable orchestrator, a verified result out.**
+Gideon sits at the top of how I approach engineering: **one accountable orchestrator, deliberate specialist work, clear boundaries, evidence-based verification, and a human in control.**
+
+That is the operating philosophy. The way I build remains grounded in something simple: start with the real problem, understand the work, and make the smallest useful thing better.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/gideon-engineering-loop.svg" width="100%" alt="Animated Gideon workflow: plan, dispatch, execute, verify, human approval, and report">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/build-philosophy-gideon.svg" width="100%" alt="Animated build philosophy combining Gideon's operating principles with the original five-step engineering process">
 
 </div>
 
-The philosophy is not simply to make agents work faster. It is to make complex work **controlled, observable, and resumable**.
+**The build process:**
 
-- **Plan before execution.** Turn the request into a scoped plan with explicit acceptance criteria.
-- **One orchestrator.** Specialists handle focused assignments; the orchestrator coordinates the work and is the single voice reporting back.
-- **Delegate deliberately.** Match each task to the right role and the least costly model that can handle it. Respect budgets and configured limits.
-- **Keep work bounded.** Use clear task ownership, checkpoints, permission boundaries, and handoffs. A worker does not get unlimited authority just because it can act.
-- **Verify independently.** A completion claim needs evidence: tests, review results, and acceptance criteria. A failed check returns the work for correction.
-- **Keep the human in command.** Consequential actions remain behind explicit approval gates. Automation supports the decision; it does not quietly take ownership of it.
-- **Preserve continuity.** Record decisions, provenance, outcomes, and handoff state so work can be inspected and resumed instead of guessed at.
+```text
+REAL PROBLEM
+    ↓
+UNDERSTAND THE WORKFLOW
+    ↓
+DESIGN THE SMALLEST USEFUL SYSTEM
+    ↓
+BUILD · TEST · OBSERVE
+    ↓
+REFINE WITH EVIDENCE
+```
 
-**Done is not when an agent says it is done. Done is when the result meets its criteria, the evidence is visible, and the right person can approve it.**
+Gideon's principles make that process disciplined: plan before execution, delegate with intent, keep work bounded, verify the result, preserve decisions and handoffs, and never confuse an agent's completion message with proof that the work is done.
 
 ## Connect
 

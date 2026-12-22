@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">PrometheusFoundry</title>
+  <desc id="desc">A geometric teal and amber forge emblem on a dark navy background.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#17283b"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9fff1"/>
+      <stop offset=".48" stop-color="#55d6be"/>
+      <stop offset="1" stop-color="#168f91"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f2a65a"/>
+      <stop offset="1" stop-color="#ffe1a8"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="640" rx="72" fill="url(#bg)"/>
+  <circle cx="320" cy="280" r="214" fill="none" stroke="#284458" stroke-width="2"/>
+  <circle cx="320" cy="280" r="190" fill="none" stroke="#55d6be" stroke-opacity=".24" stroke-width="2" stroke-dasharray="5 14"/>
+  <g filter="url(#glow)">
+    <path d="M320 92 474 181 474 359 320 448 166 359 166 181Z" fill="none" stroke="url(#metal)" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M320 145 425 206 425 328 320 389 215 328 215 206Z" fill="#0d1a29" stroke="#55d6be" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M320 184c-8 42-47 58-47 105 0 32 20 56 47 56s47-24 47-56c0-25-13-43-28-61-3 25-17 35-19 40-12-27 5-52 0-84Z" fill="url(#flame)"/>
+    <path d="M320 260c-8 22-24 31-24 54 0 16 10 28 24 28s24-12 24-28c0-14-9-24-16-34-1 13-8 19-10 22-6-15 2-27 2-42Z" fill="#fff1cf"/>
+  </g>
+  <g fill="#55d6be">
+    <circle cx="320" cy="66" r="5"/><circle cx="518" cy="280" r="5"/><circle cx="122" cy="280" r="5"/>
+    <circle cx="320" cy="494" r="5"/>
+  </g>
+  <text x="320" y="548" text-anchor="middle" fill="#f3f7fb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="5">PROMETHEUS</text>
+  <text x="320" y="584" text-anchor="middle" fill="#55d6be" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="10">FOUNDRY</text>
+</svg>

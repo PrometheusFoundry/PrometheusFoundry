@@ -11,7 +11,24 @@
 [![Profile views](https://komarev.com/ghpvc/?username=PrometheusFoundry&style=for-the-badge&color=172334&label=PROFILE+VIEWS)](https://github.com/PrometheusFoundry)
 [![Repositories](https://img.shields.io/badge/OPEN_SOURCE-EXPLORE_PROJECTS-55D6BE?style=for-the-badge&logo=github&logoColor=101827)](https://github.com/PrometheusFoundry?tab=repositories)
 
-[Profile](#who-is-prometheusfoundry) · [Projects](#the-project-ecosystem) · [Architecture](#how-the-pieces-fit) · [Principles](#engineering-principles) · [Activity](#github-activity) · [Connect](#connect)
+[Profile](#who-is-prometheusfoundry) · [Projects](#the-project-ecosystem) · [Featured](#featured-repositories) · [Architecture](#how-the-pieces-fit) · [Principles](#engineering-principles) · [Activity](#github-activity) · [Connect](#connect)
+
+</div>
+
+
+## Featured repositories
+
+<div align="center">
+
+<a href="https://github.com/PrometheusFoundry/Codename-Waypoint-StageBay-AV">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PrometheusFoundry&repo=Codename-Waypoint-StageBay-AV&hide_border=true&bg_color=0d1117&title_color=55d6be&icon_color=f5ad55&text_color=c9d1d9" alt="StageBay repository card">
+</a>
+<a href="https://github.com/PrometheusFoundry/Codename-Gideon">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PrometheusFoundry&repo=Codename-Gideon&hide_border=true&bg_color=0d1117&title_color=55d6be&icon_color=f5ad55&text_color=c9d1d9" alt="Gideon repository card">
+</a>
+
+**STAGEBAY** · AV PRODUCTION ENGINEERING  
+**GIDEON** · AI-ASSISTED ENGINEERING ORCHESTRATION
 
 </div>
 

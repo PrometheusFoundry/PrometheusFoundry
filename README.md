@@ -28,6 +28,10 @@ I build software around real operational problems. I care about tools that are u
 
 **The common thread:** take complicated work, understand the system behind it, and build something that makes the work better.
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/live-signal.svg" width="100%" alt="Animated live signal waveform">
+</div>
+
 ## 🧭 At a glance
 
 | Area | What I'm about |
@@ -154,6 +158,8 @@ Gideon is a desktop AI command center for coordinating software development work
 ## 🗺️ How the projects fit together
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit.svg" width="100%" alt="Animated orbit diagram connecting StageBay, Gideon, and Flashback Player">
 
 ```mermaid
 flowchart TD

@@ -1,14 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36720114/README.md)
-## Hi there 👋
-
-<!--
-**PrometheusFoundry/PrometheusFoundry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...<div align="center">
+[README.md](https://github.com/user-attachments/files/36720164/README.md)
+<div align="center">
 
 <img src="assets/prometheus-foundry.svg" alt="PrometheusFoundry animated forge emblem" width="180">
 
@@ -91,50 +82,5 @@ PrometheusFoundry is my workshop for exploring that space. Some projects are exp
 ### DISCOVER · ENGINEER · BUILD · REPEAT
 
 *The goal isn't to follow what's next. It's to build it.*
-<img width="360" height="360" alt="prometheus-foundry" src="https://github.com/user-attachments/assets/02029f40-dc0f-4eaa-a067-2491616d5d56" />
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
-  <title id="title">PrometheusFoundry animated forge emblem</title>
-  <desc id="desc">A geometric teal and amber flame inside a rotating orbital ring.</desc>
-  <defs>
-    <linearGradient id="flame" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#55D6BE"/>
-      <stop offset="0.55" stop-color="#6AA9FF"/>
-      <stop offset="1" stop-color="#FFB45E"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#55D6BE"/>
-      <stop offset="1" stop-color="#FFB45E"/>
-    </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <circle cx="180" cy="180" r="145" fill="#0B1020" stroke="#202A44" stroke-width="2"/>
-  <circle cx="180" cy="180" r="119" fill="none" stroke="url(#ring)" stroke-width="2.5" stroke-dasharray="34 15" opacity=".8">
-    <animateTransform attributeName="transform" type="rotate" from="0 180 180" to="360 180 180" dur="24s" repeatCount="indefinite"/>
-  </circle>
-  <ellipse cx="180" cy="180" rx="94" ry="42" fill="none" stroke="#55D6BE" stroke-width="1.5" opacity=".45" transform="rotate(-38 180 180)">
-    <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 180 180" to="-360 180 180" dur="32s" repeatCount="indefinite"/>
-  </ellipse>
-  <path d="M180 62 C194 101 238 119 229 169 C224 201 204 220 180 239 C156 220 136 201 131 169 C122 119 166 101 180 62Z" fill="url(#flame)" filter="url(#glow)">
-    <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
-      values="M180 62 C194 101 238 119 229 169 C224 201 204 220 180 239 C156 220 136 201 131 169 C122 119 166 101 180 62Z;
-              M180 52 C202 96 245 123 231 173 C222 207 204 223 180 244 C156 223 138 207 129 173 C115 123 158 96 180 52Z;
-              M180 62 C194 101 238 119 229 169 C224 201 204 220 180 239 C156 220 136 201 131 169 C122 119 166 101 180 62Z"/>
-  </path>
-  <path d="M180 133 C190 157 207 169 201 191 C197 207 189 216 180 224 C171 216 163 207 159 191 C153 169 170 157 180 133Z" fill="#0B1020" opacity=".9"/>
-  <circle cx="180" cy="180" r="8" fill="#F4F7FB">
-    <animate attributeName="r" values="7;10;7" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="180" cy="180" r="4" fill="#55D6BE"/>
-</svg>
 
 </div>
-
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

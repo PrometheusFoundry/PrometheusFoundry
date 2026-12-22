@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36720263/README.md)
 <div align="center">
 
 <img src="assets/prometheus-foundry.svg" alt="PrometheusFoundry animated forge emblem" width="180">
@@ -20,11 +19,11 @@
 
 I'm an **AV Technical Director**, independent software builder, and technology enthusiast fascinated by the intersection of engineering, software, automation, and artificial intelligence.
 
-I like understanding how things work, questioning how they've always been done, and building something better.
-
 My professional world is live events and audiovisual production. My curiosity reaches much further: software architecture, AI agents, intelligent automation, developer tools, and open-source technology.
 
-**I don't build software just to write code. I build because I see something that could work better.**
+I enjoy understanding how systems work, questioning established workflows, and turning practical problems into tools that make the work better.
+
+> **I don't build software just to write code. I build because I see something that could work better.**
 
 ## What I'm building
 
@@ -36,7 +35,7 @@ My professional world is live events and audiovisual production. My curiosity re
 
 **A connected toolkit for AV production.**
 
-An evolving platform focused on bringing practical audiovisual production workflows together: technical planning, cable takeoffs, equipment workflows, and show preparation.
+An evolving platform focused on bringing practical audiovisual workflows together: technical planning, cable takeoffs, equipment workflows, and show preparation.
 
 </td>
 <td width="50%" valign="top">
@@ -51,7 +50,7 @@ A modular multi-agent environment exploring agent orchestration, task coordinati
 </tr>
 </table>
 
-## Current areas of exploration
+## What I explore
 
 <p>
   <img src="https://img.shields.io/badge/AV_&_Live_Production-202A44?style=flat-square" alt="AV and live production">
@@ -73,7 +72,7 @@ A modular multi-agent environment exploring agent orchestration, task coordinati
 
 ## The philosophy
 
-I’m interested in the space where complex systems become approachable, disconnected tools become connected, and ambitious ideas become useful software.
+I'm interested in the space where complex systems become approachable, disconnected tools become connected, and ambitious ideas become useful software.
 
 PrometheusFoundry is my workshop for exploring that space. Some projects are experiments; others are growing into larger platforms. The common thread is a desire to make things work better.
 

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">Gideon engineering philosophy: plan, delegate, execute, verify, approve, report</title>
+<desc id="desc">An animated command pipeline. One orchestrator plans a task, dispatches bounded specialist work, execution produces evidence, independent verification checks acceptance criteria, and a human approval gate controls consequential actions. Failed checks loop back for correction. Budget and durable handoffs constrain the process.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f1b"/><stop offset="1" stop-color="#142437"/></linearGradient>
+ <linearGradient id="teal"><stop stop-color="#55d6be"/><stop offset="1" stop-color="#159b9b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#294253" stroke-opacity=".3"/></pattern>
+ </defs>
+ <rect width="1100" height="430" rx="18" fill="url(#bg)" stroke="#315064"/>
+ <rect width="1100" height="430" rx="18" fill="url(#grid)"/>
+ <g font-family="Arial,Helvetica,sans-serif">
+  <text x="34" y="36" fill="#55d6be" font-size="12" font-weight="bold" letter-spacing="3">GIDEON / THE ENGINEERING LOOP</text>
+  <text x="1065" y="36" fill="#8da5b5" font-size="10" text-anchor="end" letter-spacing="2">ONE TASK · ONE ORCHESTRATOR</text>
+  <text x="550" y="75" fill="#eaf4f5" font-size="23" text-anchor="middle" font-weight="bold">Plan first. Delegate with intent. Verify before done.</text>
+  <text x="550" y="98" fill="#9bb4c3" font-size="12" text-anchor="middle">A bounded workflow where every result has evidence and every consequential action has a gate.</text>
+ </g>
+ <g fill="none" stroke="#426174" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M205 188H245M405 188H445M605 188H645M805 188H845"/>
+  <path d="M925 230V292H525V230" stroke="#f5ad55" stroke-dasharray="6 7" opacity=".85"/>
+  <path d="M925 230V292H1010V230" stroke="#55d6be" opacity=".7"/>
+ </g>
+ <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <g>
+   <rect x="45" y="145" width="160" height="86" rx="12" fill="#123b43" stroke="#55d6be" stroke-width="2"/>
+   <text x="125" y="177" fill="#55d6be" font-size="12" font-weight="bold" letter-spacing="2">01 / PLAN</text>
+   <text x="125" y="201" fill="#fff" font-size="17" font-weight="bold">ORCHESTRATOR</text>
+   <text x="125" y="218" fill="#b5cbd2" font-size="10">Scope · criteria · sequence</text>
+  </g>
+  <g>
+   <rect x="245" y="145" width="160" height="86" rx="12" fill="#172334" stroke="#55d6be" stroke-width="1.5"/>
+   <text x="325" y="177" fill="#55d6be" font-size="12" font-weight="bold" letter-spacing="2">02 / DISPATCH</text>
+   <text x="325" y="201" fill="#fff" font-size="17" font-weight="bold">SPECIALISTS</text>
+   <text x="325" y="218" fill="#b5cbd2" font-size="10">Right role · right model</text>
+  </g>
+  <g>
+   <rect x="445" y="145" width="160" height="86" rx="12" fill="#172334" stroke="#55d6be" stroke-width="1.5"/>
+   <text x="525" y="177" fill="#55d6be" font-size="12" font-weight="bold" letter-spacing="2">03 / EXECUTE</text>
+   <text x="525" y="201" fill="#fff" font-size="17" font-weight="bold">BOUNDED WORK</text>
+   <text x="525" y="218" fill="#b5cbd2" font-size="10">Scoped tasks · checkpoints</text>
+  </g>
+  <g>
+   <rect x="645" y="145" width="160" height="86" rx="12" fill="#172334" stroke="#55d6be" stroke-width="1.5"/>
+   <text x="725" y="177" fill="#55d6be" font-size="12" font-weight="bold" letter-spacing="2">04 / VERIFY</text>
+   <text x="725" y="201" fill="#fff" font-size="17" font-weight="bold">EVIDENCE</text>
+   <text x="725" y="218" fill="#b5cbd2" font-size="10">Tests · reviews · criteria</text>
+  </g>
+  <g>
+   <rect x="845" y="145" width="160" height="86" rx="12" fill="#302719" stroke="#f5ad55" stroke-width="1.5"/>
+   <text x="925" y="177" fill="#f5ad55" font-size="12" font-weight="bold" letter-spacing="2">05 / APPROVE</text>
+   <text x="925" y="201" fill="#fff" font-size="17" font-weight="bold">HUMAN GATE</text>
+   <text x="925" y="218" fill="#e2c9a3" font-size="10">You own the decision</text>
+  </g>
+ </g>
+ <g fill="#55d6be" filter="url(#glow)">
+  <circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M205 188H845"/></circle>
+  <circle r="4"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M205 188H845"/></circle>
+ </g>
+ <g fill="#f5ad55" filter="url(#glow)"><circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M925 231V292H525V231"/></circle></g>
+ <g font-family="Arial,Helvetica,sans-serif">
+  <rect x="45" y="320" width="485" height="72" rx="11" fill="#101d2c" stroke="#315064"/>
+  <text x="68" y="345" fill="#55d6be" font-size="11" font-weight="bold" letter-spacing="2">GUARDRAILS / ALWAYS ON</text>
+  <text x="68" y="368" fill="#dce7ee" font-size="13">Task budgets · permission boundaries · explicit status</text>
+  <text x="68" y="384" fill="#8da5b5" font-size="11">No silent paid fallback. No claiming work without proof.</text>
+  <rect x="550" y="320" width="455" height="72" rx="11" fill="#101d2c" stroke="#315064"/>
+  <text x="573" y="345" fill="#f5ad55" font-size="11" font-weight="bold" letter-spacing="2">CONTINUITY / MEMORY + HANDOFF</text>
+  <text x="573" y="368" fill="#dce7ee" font-size="13">Decisions · provenance · resumable task state</text>
+  <text x="573" y="384" fill="#8da5b5" font-size="11">The orchestrator reports back. Specialists do not bypass it.</text>
+ </g>
+ <g font-family="Arial,Helvetica,sans-serif" fill="#8da5b5" font-size="10">
+  <text x="525" y="310" text-anchor="middle">FAILED CHECK → CORRECT → RE-VERIFY</text>
+  <text x="925" y="252" text-anchor="middle" fill="#f5ad55">REQUIRES YOU</text>
+ </g>
+ <path d="M45 410H1055" stroke="#315064"/>
+ <path d="M45 410H250" stroke="#55d6be" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 205;205 0;0 205" dur="5s" repeatCount="indefinite"/></path>
+</svg>

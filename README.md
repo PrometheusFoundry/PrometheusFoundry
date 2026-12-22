@@ -234,31 +234,13 @@ flowchart TB
 
 ## The build philosophy
 
-Gideon sits at the top of how I approach engineering: **one accountable orchestrator, deliberate specialist work, clear boundaries, evidence-based verification, and a human in control.**
-
-That is the operating philosophy. The way I build remains grounded in something simple: start with the real problem, understand the work, and make the smallest useful thing better.
+I start with the real-world problem, understand the workflow around it, and build toward a solution that earns its place. Gideon brings discipline to that approach: one accountable orchestrator, deliberate specialist work, clear boundaries, evidence-based verification, and a human in control.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/build-philosophy-gideon.svg" width="100%" alt="Animated build philosophy combining Gideon's operating principles with the original five-step engineering process">
+<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/build-philosophy-gideon.svg" width="100%" alt="Animated engineering philosophy showing five build stages, guided by Gideon's operating principles">
 
 </div>
-
-**The build process:**
-
-```text
-REAL PROBLEM
-    ↓
-UNDERSTAND THE WORKFLOW
-    ↓
-DESIGN THE SMALLEST USEFUL SYSTEM
-    ↓
-BUILD · TEST · OBSERVE
-    ↓
-REFINE WITH EVIDENCE
-```
-
-Gideon's principles make that process disciplined: plan before execution, delegate with intent, keep work bounded, verify the result, preserve decisions and handoffs, and never confuse an agent's completion message with proof that the work is done.
 
 ## Connect
 

@@ -110,7 +110,6 @@ A desktop toolkit for AV professionals, with **CablePath** as its cable takeoff 
 
 <div align="center">
 
-### [Flashback Player](https://github.com/PrometheusFoundry/flashback-player)
 
 **Cue-based show playback.**
 
@@ -126,7 +125,6 @@ A Windows show-control playback application for video, audio, still images, and 
 
 <sub>ELECTRON · NODE.JS · OSC · FFMPEG</sub>
 
-[Explore Flashback Player →](https://github.com/PrometheusFoundry/flashback-player)
 
 </td>
 </tr>
@@ -159,7 +157,6 @@ Gideon is a desktop AI command center for coordinating software development work
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PrometheusFoundry/PrometheusFoundry/main/assets/project-orbit.svg" width="100%" alt="Animated orbit diagram connecting StageBay, Gideon, and Flashback Player">
 
 ```mermaid
 flowchart TD
@@ -167,7 +164,6 @@ flowchart TD
     PF --> AV["AV Production"]
     PF --> AI["Intelligent Systems"]
     AV --> SB["StageBay"]
-    AV --> FB["Flashback Player"]
     AI --> GD["Gideon"]
     SB -. "production workflows" .-> FB
     GD -. "engineering automation" .-> SB

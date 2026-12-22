@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#172334"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#55d6be" stop-opacity="0"/><stop offset=".5" stop-color="#55d6be"/><stop offset="1" stop-color="#f5ad55" stop-opacity="0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1000" height="150" rx="16" fill="url(#bg)" stroke="#294253"/>
+<g fill="#8da5b5" font-family="monospace" font-size="11" letter-spacing="2"><text x="28" y="30">PROMETHEUS FOUNDRY / LIVE SIGNAL</text><text x="972" y="30" text-anchor="end">SYSTEMS IN MOTION</text></g>
+<path d="M25 82 H975" stroke="#294253" stroke-width="1"/>
+<path d="M25 82 L95 82 112 82 127 53 143 111 160 70 177 82 242 82 258 82 275 43 291 117 308 65 325 82 395 82 412 82 428 55 444 108 461 73 478 82 548 82 565 82 581 40 597 121 614 62 631 82 701 82 718 82 734 53 750 110 767 68 784 82 975 82" fill="none" stroke="#55d6be" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M-200 82 H0" stroke="url(#line)" stroke-width="8" opacity=".9"><animate attributeName="d" values="M-200 82 H0;M1000 82 H1200" dur="4s" repeatCount="indefinite"/></path>
+<g fill="#55d6be" filter="url(#glow)"><circle r="4" cy="82"><animate attributeName="cx" values="25;975;25" dur="7s" repeatCount="indefinite"/></circle><circle r="3" cy="82"><animate attributeName="cx" values="975;25;975" dur="5s" repeatCount="indefinite"/></circle></g>
+<g fill="#f5ad55"><circle cx="112" cy="53" r="3"><animate attributeName="r" values="2;5;2" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="581" cy="40" r="3"><animate attributeName="r" values="2;5;2" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="734" cy="53" r="3"><animate attributeName="r" values="2;5;2" dur="1.4s" repeatCount="indefinite"/></circle></g>
+<g font-family="monospace" font-size="10" fill="#8da5b5"><text x="28" y="128">INPUT</text><text x="500" y="128" text-anchor="middle">TRACE</text><text x="972" y="128" text-anchor="end">OUTPUT</text></g>
+</svg>

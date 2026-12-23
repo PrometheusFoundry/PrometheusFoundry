@@ -104,7 +104,7 @@ Two public projects currently define the workshop. They solve different problems
 
 **Every metre of cable, explained.**
 
-StageBay is a desktop toolkit for AV technicians. Its foundation is **CablePath**, a cable takeoff workflow built around measured routes, drawing references, cable data, and reviewable calculations.
+StageBay is a local-first desktop environment for audiovisual production engineering. It brings together connected workspaces for drawing-based planning, cable routing and takeoff, equipment coordination, signal flow, video and LED systems, show preparation, and production documentation. Cable routing is one part of the platform, not the definition of the product.
 
 | Area | Purpose |
 |---|---|

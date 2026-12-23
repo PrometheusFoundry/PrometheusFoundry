@@ -32,7 +32,10 @@
 </a>
 
 **STAGEBAY** · AV PRODUCTION ENGINEERING  
-**GIDEON** · AI-ASSISTED ENGINEERING ORCHESTRATION
+A desktop workspace for AV production planning, bringing drawings, pull sheets, cable routing, takeoffs, and project data into one traceable workflow.
+
+**GIDEON** · AI-ASSISTED ENGINEERING ORCHESTRATION  
+A desktop command center for structured AI-assisted software development: plan work, coordinate specialist agents and models, monitor execution, and verify results with human oversight.
 
 </div>
 
